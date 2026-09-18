@@ -1,4 +1,4 @@
-> ## **How to build a fundamental unit of a cell cycle oscillator with redundancy?**
+> ## **Design of a redundant minimal cell cycle oscillator**
 > Utkarsh Tripathi, Raghvendra Singh
 
 Each script reproduces the correspondingly numbered figure in the manuscript. 
